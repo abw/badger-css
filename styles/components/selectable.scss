@@ -7,7 +7,9 @@ $selectable-color: "brand" !default;
   --selected-background: var(--#{$selectable-color}-40);
 }
 
-:where(#{$dark-theme}) {
-  --selectable-background: var(--#{$selectable-color}-40);
-  --selected-background: var(--#{$selectable-color}-30);
+#{$dark-theme} {
+  :where(html) {
+    --selectable-background: var(--#{$selectable-color}-40);
+    --selected-background: var(--#{$selectable-color}-30);
+  }
 }

@@ -23,17 +23,19 @@
   --disabled-opacity: 0.5;
   --z-index: 100;
 }
-:where(#{$dark-theme} .menu) {
-  --item-color: var(--color-90);
-  --item-background: var(--color-0);
-  --item-border-color: var(--color-15);
-  --heading-color: var(--color-100);
-  --heading-background: var(--color-5);
-  // --active-color: var(--selectable-100);
-  // --active-background: var(--brand-40);
-  // --selected-background: var(--brand-30);
-  --none-color: var(--orange-40);
-  --none-background: var(--orange-0);
+#{$dark-theme} {
+  :where(.menu) {
+    --item-color: var(--color-90);
+    --item-background: var(--color-0);
+    --item-border-color: var(--color-15);
+    --heading-color: var(--color-100);
+    --heading-background: var(--color-5);
+    // --active-color: var(--selectable-100);
+    // --active-background: var(--brand-40);
+    // --selected-background: var(--brand-30);
+    --none-color: var(--orange-40);
+    --none-background: var(--orange-0);
+  }
 }
 
 .menu {

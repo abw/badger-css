@@ -27,13 +27,15 @@ $dropdown-visible:        '&:hover, &:has(:focus)';
   --separator-width:    2px;
   --transform-origin:   top left;
 }
-#{$dark-theme} .dropdown {
-  --border-color:     var(--color-20);
-  --color:            var(--color-100);
-  --background-color: var(--color-10);
-  --item-color:       var(--color-80);
-  --hover-color:      var(--color-100);
-  --hover-background: var(--color-20);
+#{$dark-theme} {
+  .dropdown {
+    --border-color:     var(--color-20);
+    --color:            var(--color-100);
+    --background-color: var(--color-10);
+    --item-color:       var(--color-80);
+    --hover-color:      var(--color-100);
+    --hover-background: var(--color-20);
+  }
 }
 
 .dropdown {

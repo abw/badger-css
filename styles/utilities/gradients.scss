@@ -20,7 +20,9 @@ $gradient-angles:
   }
 }
 
-:where(#{$dark-theme} .gradient) {
-  --gradient-from: var(--color-50);
-  --gradient-to: var(--color-30);
+#{$dark-theme} {
+  :where(.gradient) {
+    --gradient-from: var(--color-50);
+    --gradient-to: var(--color-30);
+  }
 }

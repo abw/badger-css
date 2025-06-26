@@ -11,11 +11,14 @@
   --legend-size: #{$fieldset-legend-size};
   --background-color: var(--color-100);
 }
-#{$dark-theme} :is(fieldset) {
-  --border-color: var(--color-30);
-  --legend-color: var(--color-50);
-  --border-focus: var(--color-50);
-  --legend-focus: var(--color-70);
+
+#{$dark-theme} {
+  :is(fieldset) {
+    --border-color: var(--color-30);
+    --legend-color: var(--color-50);
+    --border-focus: var(--color-50);
+    --legend-focus: var(--color-70);
+  }
 }
 
 fieldset {
