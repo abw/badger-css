@@ -1,8 +1,8 @@
 #--------------------------------------------------------------------------
-# This config file is used by ../bin/export-palette-scss.js to export the
-# ./badger-css-palette.json file into SCSS files in styles/config/palette
+# This config file is used by badger-palette (@abw/badger-palette) to export the
+# ./badger-css-palette.json file into SCSS files in styles/color
 # It is usually invoked by running `pnpm build:palette` which is an alias
-# for `bin/export-palette-scss.js -c config/export-palette-scss.yaml -v`.
+# for `badger-palette -c config/export-palette-scss.yaml -v`.
 #--------------------------------------------------------------------------
 
 # Path to palette data file (downloaded from badger-color)

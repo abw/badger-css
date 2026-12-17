@@ -1,23 +1,14 @@
 {
   "name": "@abw/badger-css",
-  "version": "1.2.8",
+  "version": "2.0.0",
   "description": "Badger CSS",
   "type": "module",
-  "main": "./dist/badger-css.umd.cjs",
-  "module": "./dist/badger-css.js",
   "files": [
     "dist"
   ],
   "exports": {
-    ".": {
-      "import": "./dist/badger-css.js",
-      "require": "./dist/badger-css.umd.cjs"
-    },
     "./config/*": "./dist/config/*",
     "./styles/*": "./dist/styles/*"
-  },
-  "bin": {
-    "badger-css-palette-scss": "./dist/bin/badger-css-palette-scss.js"
   },
   "author": "Andy Wardley",
   "license": "ISC",
@@ -27,13 +18,13 @@
   "scripts": {
     "dev": "vite --config vite.docs.js",
     "test": "vitest --ui --coverage",
-    "build:palette": "bin/badger-css-palette-scss.js -c config/export-palette-scss.yaml -v",
+    "build:palette": "badger-palette -c config/export-palette-scss.yaml -v",
     "build:scss": "bin/build-css.sh",
-    "build:vite": "vite build",
+    "build:dist": "node bin/build-dist.js",
     "build:docs": "vite build --config vite.docs.js",
-    "build": "$npm_execpath build:palette && $npm_execpath build:scss && $npm_execpath build:vite && $npm_execpath build:docs",
+    "build": "$npm_execpath build:palette && $npm_execpath build:scss && $npm_execpath build:dist && $npm_execpath build:docs",
     "preview": "vite preview --config vite.docs.js",
-    "lint": "eslint 'website/**/*.{js,jsx}' 'lib/**/*.{js,jsx}'"
+    "lint": "eslint 'website/**/*.{js,jsx}'"
   },
   "homepage": "https://abw.github.io/badger-css",
   "repository": {
@@ -43,15 +34,12 @@
   "bugs": {
     "url": "https://github.com/abw/badger-css/issues"
   },
-  "dependencies": {
-    "@abw/badger": "^1.5.1",
-    "@abw/badger-filesystem": "^1.3.3",
-    "@abw/badger-utils": "^1.2.7"
-  },
   "devDependencies": {
     "@abw/badger-color": "^0.0.9",
+    "@abw/badger-palette": "^1.0.0",
     "@abw/badger-react-ui": "^1.3.3",
     "@abw/badger-timestamp": "^1.0.5",
+    "@abw/badger-utils": "^1.2.7",
     "@abw/badger-website": "^0.2.5",
     "@abw/react-context": "^2.0.4",
     "@abw/react-night-and-day": "^0.0.5",
@@ -74,7 +62,6 @@
     "react-shadow": "^20.3.0",
     "react-syntax-highlighter": "^15.5.0",
     "rehype-mdx-code-props": "^3.0.1",
-    "rollup-plugin-copy": "^3.4.0",
     "sass": "1.78.0",
     "vite": "^5.4.2",
     "vite-jsconfig-paths": "^2.0.1",

@@ -51,6 +51,18 @@ into your stylesheet.
 @import '@abw/badger-css/styles/badger.scss';
 ```
 
+## Upgrading to Version 2
+
+The styles are unchanged.  The palette generator, previously the
+`badger-css-palette-scss` command and the JavaScript export of this package,
+has moved to [@abw/badger-palette](https://github.com/abw/badger-palette).
+
+```bash
+$ pnpm add -D @abw/badger-palette
+```
+
+It installs a `badger-palette` command, which also answers to the old name.
+
 ## Configuration Options
 
 There are lots.  This documentation is TODO.
